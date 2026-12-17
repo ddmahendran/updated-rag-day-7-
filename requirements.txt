@@ -1,0 +1,7 @@
+streamlit>=1.50
+google-genai>=1.0
+numpy
+pypdf
+python-docx
+requests
+beautifulsoup4
